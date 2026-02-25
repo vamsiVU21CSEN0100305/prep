@@ -1,0 +1,142 @@
+/* 1. Global Reset & Background Gradient */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', -apple-system, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    color: #ffffff;
+    /* Mesh Gradient Background: Deep Blue to Dark Slate */
+    background: radial-gradient(at 0% 0%, hsla(253,16%,7%,1) 0, transparent 50%), 
+                radial-gradient(at 50% 0%, hsla(225,39%,30%,1) 0, transparent 50%), 
+                radial-gradient(at 100% 0%, hsla(339,49%,30%,1) 0, transparent 50%);
+    background-color: #0b0e14;
+    background-attachment: fixed;
+    line-height: 1.6;
+}
+
+/* 2. Glassmorphism Shared Class */
+.glass-panel {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 16px;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+}
+
+/* 3. Header & Navigation */
+header {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+#nav-container {
+    position: sticky;
+    top: 20px;
+    z-index: 1000;
+    margin: 20px auto;
+    width: fit-content;
+}
+
+#navlinks {
+    display: flex;
+    gap: 20px;
+    padding: 12px 30px;
+    background: rgba(255, 255, 255, 0.03);
+    backdrop-filter: blur(15px);
+    border-radius: 50px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+#navlinks a {
+    color: #cbd5e1;
+    text-decoration: none;
+    font-size: 0.9rem;
+    transition: 0.3s;
+}
+
+#navlinks a:hover {
+    color: #38bdf8; /* Modern Cyan */
+    text-shadow: 0 0 10px rgba(56, 189, 248, 0.5);
+}
+
+/* 4. Main Content Sections */
+main {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+section {
+    margin-bottom: 40px;
+    padding: 30px;
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    transition: transform 0.3s ease;
+}
+
+section:hover {
+    transform: translateY(-5px);
+    background: rgba(255, 255, 255, 0.08);
+}
+
+/* 5. Skills Categories */
+#skills-section {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+#skills-category {
+    background: rgba(255, 255, 255, 0.03);
+    padding: 20px;
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+/* 6. Images */
+img {
+    max-width: 100%;
+    border-radius: 12px;
+    margin: 20px 0;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* 7. Contact Hub (The Toggle Button) */
+.hub-content {
+    margin-top: 20px;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.hub-link {
+    color: #38bdf8;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Typography Accents */
+h1, h2, h3 {
+    margin-bottom: 15px;
+    color: #f1f5f9;
+}
+
+#about, #skills, #experience, #projects {
+    color: #38bdf8;
+}
+
+pre {
+    white-space: pre-wrap;
+    font-size: 0.9rem;
+    color: #94a3b8;
+}
